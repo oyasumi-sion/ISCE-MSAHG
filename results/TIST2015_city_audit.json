@@ -1,0 +1,180 @@
+{
+  "source": "Foursquare TIST2015",
+  "assignment": {
+    "rule": "matching country and nearest requested city centre",
+    "radius_km": 40.0
+  },
+  "cities": {
+    "London": {
+      "lat": 51.487911,
+      "lon": -0.178002,
+      "country_code": "GB",
+      "country": "United Kingdom",
+      "type": "National and provincial capital",
+      "assigned_pois": 28687,
+      "observed_pois": 28687,
+      "checkins": 188530,
+      "users": 9724,
+      "users_ge_5_checkins": 5006,
+      "users_ge_10_checkins": 3175,
+      "pois_ge_5_checkins": 7715,
+      "pois_ge_10_checkins": 3951,
+      "top_categories_by_poi_count": [
+        [
+          "Pub",
+          1640
+        ],
+        [
+          "Office",
+          1427
+        ],
+        [
+          "Caf\u001a\u001a",
+          937
+        ],
+        [
+          "Coffee Shop",
+          864
+        ],
+        [
+          "Home (private)",
+          800
+        ],
+        [
+          "Hotel",
+          769
+        ],
+        [
+          "Bar",
+          695
+        ],
+        [
+          "Grocery Store",
+          651
+        ],
+        [
+          "Train Station",
+          612
+        ],
+        [
+          "Italian Restaurant",
+          540
+        ]
+      ]
+    },
+    "Singapore": {
+      "lat": 1.268856,
+      "lon": 103.831795,
+      "country_code": "SG",
+      "country": "Singapore",
+      "type": "National capital",
+      "assigned_pois": 33892,
+      "observed_pois": 33892,
+      "checkins": 356381,
+      "users": 8734,
+      "users_ge_5_checkins": 4908,
+      "users_ge_10_checkins": 3746,
+      "pois_ge_5_checkins": 9894,
+      "pois_ge_10_checkins": 5795,
+      "top_categories_by_poi_count": [
+        [
+          "Home (private)",
+          2837
+        ],
+        [
+          "Residential Building (Apartment / Condo)",
+          1487
+        ],
+        [
+          "Chinese Restaurant",
+          1037
+        ],
+        [
+          "Bus Station",
+          1016
+        ],
+        [
+          "Office",
+          996
+        ],
+        [
+          "Building",
+          971
+        ],
+        [
+          "Coffee Shop",
+          898
+        ],
+        [
+          "Asian Restaurant",
+          800
+        ],
+        [
+          "Caf\u001a\u001a",
+          769
+        ],
+        [
+          "College Classroom",
+          657
+        ]
+      ]
+    },
+    "Chicago": {
+      "lat": 41.826546,
+      "lon": -87.641298,
+      "country_code": "US",
+      "country": "United States",
+      "type": "Other",
+      "assigned_pois": 21949,
+      "observed_pois": 21949,
+      "checkins": 184873,
+      "users": 6885,
+      "users_ge_5_checkins": 3129,
+      "users_ge_10_checkins": 2057,
+      "pois_ge_5_checkins": 7093,
+      "pois_ge_10_checkins": 4165,
+      "top_categories_by_poi_count": [
+        [
+          "Home (private)",
+          1135
+        ],
+        [
+          "Office",
+          668
+        ],
+        [
+          "Bar",
+          574
+        ],
+        [
+          "Residential Building (Apartment / Condo)",
+          569
+        ],
+        [
+          "Building",
+          507
+        ],
+        [
+          "Mexican Restaurant",
+          424
+        ],
+        [
+          "Coffee Shop",
+          403
+        ],
+        [
+          "Salon / Barbershop",
+          395
+        ],
+        [
+          "Sandwich Place",
+          366
+        ],
+        [
+          "Bank",
+          341
+        ]
+      ]
+    }
+  }
+}

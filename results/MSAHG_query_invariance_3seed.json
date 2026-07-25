@@ -1,0 +1,496 @@
+{
+  "changed_fields": [
+    "user_seq",
+    "time_seq",
+    "user_seq_len",
+    "user_seq_mask",
+    "last_time",
+    "poi_group"
+  ],
+  "experiment": "same-user same-scenario history-only counterfactual",
+  "global_max_abs_logit_delta": 0.0,
+  "groups": {
+    "POI": {
+      "0": {
+        "different_last_poi_rate": {
+          "mean": 0.7292576419213974,
+          "std": 0.0
+        },
+        "different_real_targets_rate": {
+          "mean": 0.7729257641921398,
+          "std": 0.0
+        },
+        "example_seed2023": {
+          "base_index": 3,
+          "base_key": "1_0",
+          "base_label": 146,
+          "base_last_poi": 123,
+          "base_last_time": 34,
+          "base_length": 7,
+          "base_top10": [
+            146,
+            706,
+            4733,
+            3156,
+            2901,
+            2902,
+            4296,
+            1474,
+            3218,
+            1098
+          ],
+          "counterfactual_top10": [
+            146,
+            706,
+            4733,
+            3156,
+            2901,
+            2902,
+            4296,
+            1474,
+            3218,
+            1098
+          ],
+          "donor_index": 4,
+          "donor_key": "1_1",
+          "donor_label": 706,
+          "donor_last_poi": 146,
+          "donor_last_time": 37,
+          "donor_length": 6,
+          "max_abs_logit_delta": 0.0,
+          "user": 1
+        },
+        "max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_js_divergence": {
+          "mean": 5.964201657213632e-10,
+          "std": 5.22297084673776e-10
+        },
+        "mean_pair_max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_top10_jaccard": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "name": "Downtown",
+        "pairs": 229,
+        "top10_exact_match_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unique_user_task_contexts": 88
+      },
+      "1": {
+        "different_last_poi_rate": {
+          "mean": 0.8888888888888888,
+          "std": 0.0
+        },
+        "different_real_targets_rate": {
+          "mean": 0.8828282828282829,
+          "std": 0.0
+        },
+        "example_seed2023": {
+          "base_index": 0,
+          "base_key": "0_0",
+          "base_label": 1831,
+          "base_last_poi": 88,
+          "base_last_time": 80,
+          "base_length": 6,
+          "base_top10": [
+            88,
+            83,
+            5185,
+            2532,
+            441,
+            4665,
+            2914,
+            82,
+            2880,
+            1234
+          ],
+          "counterfactual_top10": [
+            88,
+            83,
+            5185,
+            2532,
+            441,
+            4665,
+            2914,
+            82,
+            2880,
+            1234
+          ],
+          "donor_index": 1,
+          "donor_key": "0_1",
+          "donor_label": 680,
+          "donor_last_poi": 1981,
+          "donor_last_time": 88,
+          "donor_length": 4,
+          "max_abs_logit_delta": 0.0,
+          "user": 0
+        },
+        "max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_js_divergence": {
+          "mean": 8.17230896198664e-10,
+          "std": 7.933509288562566e-10
+        },
+        "mean_pair_max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_top10_jaccard": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "name": "Suburban",
+        "pairs": 495,
+        "top10_exact_match_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unique_user_task_contexts": 130
+      }
+    },
+    "Time": {
+      "0": {
+        "different_last_poi_rate": {
+          "mean": 0.8522167487684729,
+          "std": 0.0
+        },
+        "different_real_targets_rate": {
+          "mean": 0.8522167487684729,
+          "std": 0.0
+        },
+        "example_seed2023": {
+          "base_index": 3,
+          "base_key": "1_0",
+          "base_label": 146,
+          "base_last_poi": 123,
+          "base_last_time": 34,
+          "base_length": 7,
+          "base_top10": [
+            146,
+            706,
+            2901,
+            2902,
+            4733,
+            3156,
+            4296,
+            123,
+            3218,
+            1474
+          ],
+          "counterfactual_top10": [
+            146,
+            706,
+            2901,
+            2902,
+            4733,
+            3156,
+            4296,
+            123,
+            3218,
+            1474
+          ],
+          "donor_index": 4,
+          "donor_key": "1_1",
+          "donor_label": 706,
+          "donor_last_poi": 146,
+          "donor_last_time": 37,
+          "donor_length": 6,
+          "max_abs_logit_delta": 0.0,
+          "user": 1
+        },
+        "max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_js_divergence": {
+          "mean": 5.641801088218389e-10,
+          "std": 9.448274546437648e-11
+        },
+        "mean_pair_max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_top10_jaccard": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "name": "Weekday",
+        "pairs": 609,
+        "top10_exact_match_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unique_user_task_contexts": 156
+      },
+      "1": {
+        "different_last_poi_rate": {
+          "mean": 0.8902439024390244,
+          "std": 0.0
+        },
+        "different_real_targets_rate": {
+          "mean": 0.9146341463414634,
+          "std": 0.0
+        },
+        "example_seed2023": {
+          "base_index": 0,
+          "base_key": "0_0",
+          "base_label": 1831,
+          "base_last_poi": 88,
+          "base_last_time": 80,
+          "base_length": 6,
+          "base_top10": [
+            88,
+            83,
+            5185,
+            2532,
+            82,
+            4665,
+            441,
+            4401,
+            1234,
+            1981
+          ],
+          "counterfactual_top10": [
+            88,
+            83,
+            5185,
+            2532,
+            82,
+            4665,
+            441,
+            4401,
+            1234,
+            1981
+          ],
+          "donor_index": 1,
+          "donor_key": "0_1",
+          "donor_label": 680,
+          "donor_last_poi": 1981,
+          "donor_last_time": 88,
+          "donor_length": 4,
+          "max_abs_logit_delta": 0.0,
+          "user": 0
+        },
+        "max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_js_divergence": {
+          "mean": 3.773728213387563e-10,
+          "std": 3.395455603314589e-10
+        },
+        "mean_pair_max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_top10_jaccard": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "name": "Weekend",
+        "pairs": 82,
+        "top10_exact_match_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unique_user_task_contexts": 95
+      }
+    },
+    "User": {
+      "0": {
+        "different_last_poi_rate": {
+          "mean": 0.8630849220103988,
+          "std": 1.3597399555105182e-16
+        },
+        "different_real_targets_rate": {
+          "mean": 0.8422876949740035,
+          "std": 0.0
+        },
+        "example_seed2023": {
+          "base_index": 0,
+          "base_key": "0_0",
+          "base_label": 1831,
+          "base_last_poi": 88,
+          "base_last_time": 80,
+          "base_length": 6,
+          "base_top10": [
+            88,
+            2532,
+            5185,
+            83,
+            2880,
+            4665,
+            82,
+            5040,
+            441,
+            3776
+          ],
+          "counterfactual_top10": [
+            88,
+            2532,
+            5185,
+            83,
+            2880,
+            4665,
+            82,
+            5040,
+            441,
+            3776
+          ],
+          "donor_index": 1,
+          "donor_key": "0_1",
+          "donor_label": 680,
+          "donor_last_poi": 1981,
+          "donor_last_time": 88,
+          "donor_length": 4,
+          "max_abs_logit_delta": 0.0,
+          "user": 0
+        },
+        "max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_js_divergence": {
+          "mean": 6.275447359911615e-10,
+          "std": 5.437259562902418e-10
+        },
+        "mean_pair_max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_top10_jaccard": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "name": "Local",
+        "pairs": 577,
+        "top10_exact_match_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unique_user_task_contexts": 114
+      },
+      "1": {
+        "different_last_poi_rate": {
+          "mean": 0.8980582524271844,
+          "std": 1.3597399555105182e-16
+        },
+        "different_real_targets_rate": {
+          "mean": 0.9174757281553397,
+          "std": 1.3597399555105182e-16
+        },
+        "example_seed2023": {
+          "base_index": 43,
+          "base_key": "10_0",
+          "base_label": 821,
+          "base_last_poi": 814,
+          "base_last_time": 19,
+          "base_length": 6,
+          "base_top10": [
+            821,
+            1321,
+            814,
+            1238,
+            1084,
+            30,
+            5149,
+            381,
+            2089,
+            879
+          ],
+          "counterfactual_top10": [
+            821,
+            1321,
+            814,
+            1238,
+            1084,
+            30,
+            5149,
+            381,
+            2089,
+            879
+          ],
+          "donor_index": 44,
+          "donor_key": "10_1",
+          "donor_label": 821,
+          "donor_last_poi": 814,
+          "donor_last_time": 19,
+          "donor_length": 24,
+          "max_abs_logit_delta": 0.0,
+          "user": 10
+        },
+        "max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_js_divergence": {
+          "mean": 2.056944646973384e-10,
+          "std": 2.1442251875195956e-10
+        },
+        "mean_pair_max_abs_logit_delta": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_top10_jaccard": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "name": "Tourist",
+        "pairs": 206,
+        "top10_exact_match_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unique_user_task_contexts": 45
+      }
+    }
+  },
+  "seeds": [
+    2023,
+    2024,
+    2025
+  ],
+  "total_pairs_per_seed": 2198,
+  "weighted_different_last_poi_rate": 0.8562329390354868,
+  "weighted_different_real_targets_rate": 0.856687898089172,
+  "weighted_max_abs_logit_delta": 0.0,
+  "weighted_mean_abs_logit_delta": 0.0,
+  "weighted_mean_js_divergence": 6.005942409396546e-10,
+  "weighted_mean_pair_max_abs_logit_delta": 0.0,
+  "weighted_mean_top10_jaccard": 1.0,
+  "weighted_top10_exact_match_rate": 1.0
+}

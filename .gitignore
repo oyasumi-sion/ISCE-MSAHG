@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+*.swp
+*:Zone.Identifier
+
+# Downloaded and derived data
+data/
+**/datasets/*
+*.pkl
+*.pk
+*.zip
+
+# Training outputs and model weights
+**/output/
+**/outputs/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+wandb/
+runs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+
+# LaTeX build products (keep source and the submitted PDF)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
